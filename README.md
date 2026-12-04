@@ -6,6 +6,10 @@
 - Equipe: [Gabriel Sinedino de Oliveira](https://github.com/GSO-GPU), [João Paulo Araujo Lima da Silva](https://github.com/dvjpa)
 - Descrição: Administração e gestão de animais e fazenda,promover a inclusão digital no setor rural, aproximando os pequenos agricultores das inovações tecnológicas e oferecendo uma solução simples e prática para comunicação, gestão e comércio.
 - GitHub: https://github.com/dvjpa/Rumix
+### Site NUARTE-SPP
+- Equipe: [Sabrina Silva](https://github.com/SabrinaSilva-16) e [Sônia Isis](https://github.com/Sunny-Creature)
+- Descrição: Site dedicado ao Núcleo de Artes do Potengi do Instituto Federal do Rio Grande do Norte <i>Campus</i> São Paulo do Potengi (IFRN-SPP), permitindo o público interno e externo de conhecer e acompanhar informações do núcleo.
+- Github: https://github.com/Sunny-Creature/Site-NUARTE-SPP
 ### Didacta Vision
 - Equipe: [Rafael Santos](https://github.com/rafael-santosdev) e [Danilo Lima](https://github.com/dlslima)
 - Descrição: Plataforma web desenvolvida para apoiar a divulgação, organização e gerenciamento de sessões de filmes educativos, permitindo que usuários acompanhem informações sobre os filmes, realizem reservas, recebam notificações, participem de discussões e interajam com o projeto, enquanto administradores gerenciam filmes, sessões, usuários, reservas e demais atividades do sistema.
