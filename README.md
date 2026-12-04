@@ -6,15 +6,21 @@
 - Equipe: [Gabriel Sinedino de Oliveira](https://github.com/GSO-GPU), [João Paulo Araujo Lima da Silva](https://github.com/dvjpa)
 - Descrição: Administração e gestão de animais e fazenda,promover a inclusão digital no setor rural, aproximando os pequenos agricultores das inovações tecnológicas e oferecendo uma solução simples e prática para comunicação, gestão e comércio.
 - GitHub: https://github.com/dvjpa/Rumix
+### Didacta Vision
+- Equipe: [Rafael Santos](https://github.com/rafael-santosdev) e [Danilo Lima](https://github.com/dlslima)
+- Descrição: Plataforma web desenvolvida para apoiar a divulgação, organização e gerenciamento de sessões de filmes educativos, permitindo que usuários acompanhem informações sobre os filmes, realizem reservas, recebam notificações, participem de discussões e interajam com o projeto, enquanto administradores gerenciam filmes, sessões, usuários, reservas e demais atividades do sistema.
+- Github: https://github.com/rafael-santosdev/Didacta-Vision
 
 ### SOS Animais de Riachuelo
 - Equipe: [Otton Pierre](https://github.com/OttonPierre), [Gustavo Lunnyê](https://github.com/Gusta567u) e [João Pedro](https://github.com/oi-jotape)
 - Descrição: O SOS Animais de Riachuelo é um site criado para apoiar e organizar a comunidade local envolvida no resgate e cuidado de animais em situação de abandono ou vulnerabilidade. A plataforma tem como objetivo facilitar a comunicação entre voluntários, divulgar animais que precisam de ajuda, registrar resgates e promover a colaboração da população. Dessa forma, o site busca tornar o trabalho de proteção animal mais organizado, eficiente e acessível para toda a comunidade de Riachuelo.
 - Github: https://github.com/OttonPierre/ProjetoRiachuelo
 
-### Project: <a>https://github.com/users/devigMurilo/projects/2</a>
-- Team: [Igor Murilo](https://github.com/devigMurilo), [Ellison](https://github.com/ellisonpanda),[Wallison](https://github.com/WallisonAndre),
+### BE-Desk
+- Equipe: [Igor Murilo](https://github.com/devigMurilo), [Ellison](https://github.com/ellisonpanda) e [Wallison](https://github.com/WallisonAndre)
+- Descrição: O BE-Desk é um sistema web de reserva de espaços e organização de eventos do Bloco E do IFRN. A plataforma digitaliza o uso da quadra, do ginásio e das salas, com grade de horários por sala e por semana, pedidos de reserva aprovados pela administração, eventos com inscrição e limite de vagas, notificações e login pela conta institucional do SUAP, substituindo os antigos registros manuais.
 - Github: https://github.com/WallisonAndre/BE-Desk
+- Project: https://github.com/users/WallisonAndre/projects/2
 ### IntelIF
 - Equipe: [Lucas Thierry](https://github.com/lucasthierry9) [Matheus Fabricio](https://github.com/MatheusFabSouza)
 - Descrição: IntelIF é um sistema acadêmico criado para ajudar estudantes do IFRN em suas dependências educacionais, com opção de login no SUAP e suporte a Google Classroom para melhor comunicação entre alunos e plataformas, alem de diversas funcionalidades com cunho educaional.
