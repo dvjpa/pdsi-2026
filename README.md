@@ -2,6 +2,10 @@
 
 ## Catálogo dos projetos trabalhados na disciplina de PDSI - ano 2026
 
+### Site NUARTE-SPP
+- Equipe: [Sabrina Silva](https://github.com/SabrinaSilva-16) e [Sônia Isis](https://github.com/Sunny-Creature)
+- Descrição: Site dedicado ao Núcleo de Artes do Potengi do Instituto Federal do Rio Grande do Norte <i>Campus</i> São Paulo do Potengi (IFRN-SPP), permitindo o público interno e externo de conhecer e acompanhar informações do núcleo.
+- Github: https://github.com/Sunny-Creature/Site-NUARTE-SPP
 ### Didacta Vision
 - Equipe: [Rafael Santos](https://github.com/rafael-santosdev) e [Danilo Lima](https://github.com/dlslima)
 - Descrição: Plataforma web desenvolvida para apoiar a divulgação, organização e gerenciamento de sessões de filmes educativos, permitindo que usuários acompanhem informações sobre os filmes, realizem reservas, recebam notificações, participem de discussões e interajam com o projeto, enquanto administradores gerenciam filmes, sessões, usuários, reservas e demais atividades do sistema.
